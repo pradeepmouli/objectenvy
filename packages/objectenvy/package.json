@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@dotenvx/dotenvx": "^2.38.2",
-    "@types/node": "^26.6.2",
+    "@types/node": "^26.6.11",
     "commander": "^15.1.0",
     "tsx": "^4.23.15",
     "type-fest": "^5.10.0",
